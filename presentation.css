@@ -15,3 +15,6 @@
 .video-meta h3{font:600 22px 'Space Grotesk',sans-serif;margin:10px 0 8px;color:#fff}
 .video-meta p{color:#b7c9ca;line-height:1.55;margin:0;font-size:14px}
 @media(max-width:850px){.demos-section .section-top{grid-template-columns:1fr}}
+
+.future{background:#fff}
+.future-grid{margin-top:55px}
